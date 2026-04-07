@@ -1,0 +1,76 @@
+{% extends 'base.html' %} {% load static %} {% block content %}
+<div class="page-container">
+  <p class="tag">LikeLion_14th_session</p>
+  <h1 class="title">멋사 14기 프론트세션 2주차</h1>
+  <h6 class="welcome">세션 정리!</h6>
+
+  <div class="section">
+    <div class="section-title">🦁 Review 🦁</div>
+    <ul>
+      <li>Project : 하나의 전체 서비스</li>
+      <li>App : 프로젝트를 구성하는 기능의 집합 단위</li>
+      <img src="{% static 'images/MTV.png' %}" alt="MTV" width="300px" />
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🦁 Django page 🦁</div>
+    <ul>
+      <li>HTML : 유저에게 제공할 HTML 파일들은 Templates 폴더로 관리</li>
+      <li>View : 특정 URL이 ~.html에 보여지게 하기 위해 선언 후 렌더링</li>
+      <li>URL 연결 : 특정 url로 요청을 해당 매서드와 연결하고 네이밍</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🦁 Template 언어 🦁</div>
+    <ul>
+      <li>
+        링크 연결(페이지 간 이동) : urls.py에서 지정한 name을 이용하여 연결
+      </li>
+      <li>
+        변수 사용
+        <ul>
+          {{value}}
+        </ul>
+        <ul>
+          {{attribute}}
+        </ul>
+        <ul>
+          {{list}}
+        </ul>
+        <ul>
+          {{dict}}
+        </ul>
+      </li>
+      <li>반복문 : Python 문법 참고</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🦁 중복 html 파일 정리 🦁</div>
+    <ul>
+      <li>
+        template 상속 : project 디렉토리 내에 templates 폴더를 만들어 중복되는
+        코드를 저장하고, 이후 extends(상속)과 block을 통한 작업으로 업무 효율성
+        up
+      </li>
+      <li>
+        navbar 분리 : 상속 영역이 많아질수록 각각 분리하여 저장하고 include
+      </li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-title">🦁 정적 파일 분리 🦁</div>
+    <ul>
+      <li>CSS 분리 : load 후, css 파일 경로 연결을 통해 정적 파일과 연결</li>
+      <li>image 분리 : 폴더 내에 업로드한 파일명으로 연결</li>
+    </ul>
+    <p>
+      # load static은 파일별로 독립적으로 적용되기 때문에 상속에 load 했더라도
+      ~.html 파일에도 선언해야 함!
+    </p>
+  </div>
+</div>
+{% endblock %}
